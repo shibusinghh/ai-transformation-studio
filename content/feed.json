@@ -1,6 +1,220 @@
 {
-  "updated": "2026-11-30T17:16:41.683090+00:00",
+  "updated": "2026-12-02T00:08:13.084410+00:00",
   "items": [
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T23:25:16+00:00",
+      "score": 4,
+      "matched": [
+        "claude"
+      ]
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T20:16:23+00:00",
+      "score": 2,
+      "matched": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica",
+      "published": "2026-12-01T19:17:08+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T18:59:25+00:00",
+      "score": 18,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "anthropic",
+        "openai",
+        "agents"
+      ]
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T17:45:00+00:00",
+      "score": 2,
+      "matched": [
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge AI",
+      "published": "2026-12-01T17:15:33-05:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge AI",
+      "published": "2026-12-01T16:07:43-05:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-01T16:01:24+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge AI",
+      "published": "2026-12-01T15:45:10-05:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T15:00:00+00:00",
+      "score": 2,
+      "matched": [
+        "agentic"
+      ]
+    },
+    {
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T13:10:00+00:00",
+      "score": 2,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T13:00:00+00:00",
+      "score": 5,
+      "matched": [
+        "ai agent",
+        "enterprise",
+        "productivity"
+      ]
+    },
+    {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "source": "The Verge AI",
+      "published": "2026-12-01T12:34:13-05:00",
+      "score": 2,
+      "matched": [
+        "ai agent"
+      ]
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T12:00:00+00:00",
+      "score": 9,
+      "matched": [
+        "agentic",
+        "ai agent",
+        "ai agents",
+        "enterprise",
+        "agents"
+      ]
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-01T10:25:16+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T21:17:40+00:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica",
+      "published": "2026-11-30T20:13:36+00:00",
+      "score": 12,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents",
+        "productivity"
+      ]
+    },
+    {
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-30T20:09:28+00:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge AI",
+      "published": "2026-11-30T18:06:28-05:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "source": "Wired AI",
+      "published": "2026-11-30T18:02:03+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
     {
       "title": "Google backtracks on controversial AI training policy",
       "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
@@ -12,69 +226,14 @@
       ]
     },
     {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-30T15:59:45+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "source": "Ars Technica",
-      "published": "2026-11-30T14:40:03+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-30T13:47:50+00:00",
-      "score": 7,
-      "matched": [
-        "agentic",
-        "productivity",
-        "microsoft",
-        "google"
-      ]
-    },
-    {
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "source": "The Verge AI",
-      "published": "2026-11-30T10:15:41-05:00",
-      "score": 4,
-      "matched": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "source": "The Verge AI",
-      "published": "2026-11-30T10:10:04-05:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge AI",
-      "published": "2026-11-30T08:14:30-05:00",
+      "published": "2026-11-30T14:14:07-05:00",
       "score": 5,
       "matched": [
-        "agents",
-        "microsoft",
-        "google"
+        "openai",
+        "chatgpt"
       ]
     },
     {
@@ -86,27 +245,6 @@
       "matched": [
         "claude",
         "chatgpt"
-      ]
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-28T20:45:00+00:00",
-      "score": 8,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-28T17:46:47+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
       ]
     }
   ],
