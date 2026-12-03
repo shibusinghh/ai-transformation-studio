@@ -1,6 +1,120 @@
 {
-  "updated": "2026-12-02T00:08:13.084410+00:00",
+  "updated": "2026-12-03T05:25:28.475933+00:00",
   "items": [
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T02:10:36+00:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired AI",
+      "published": "2026-12-03T00:00:00+00:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica",
+      "published": "2026-12-02T19:21:36+00:00",
+      "score": 6,
+      "matched": [
+        "gemini",
+        "google"
+      ]
+    },
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T14:35:00+00:00",
+      "score": 6,
+      "matched": [
+        "openai",
+        "chatgpt"
+      ]
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge AI",
+      "published": "2026-12-02T14:01:43-05:00",
+      "score": 6,
+      "matched": [
+        "gemini",
+        "google"
+      ]
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T14:00:00+00:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T13:01:50+00:00",
+      "score": 10,
+      "matched": [
+        "enterprise ai",
+        "accenture",
+        "enterprise"
+      ]
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-02T13:00:00+00:00",
+      "score": 15,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "anthropic",
+        "openai",
+        "agents"
+      ]
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge AI",
+      "published": "2026-12-02T09:30:00-05:00",
+      "score": 11,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "openai",
+        "enterprise",
+        "agents"
+      ]
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "source": "The Verge AI",
+      "published": "2026-12-02T07:27:57-05:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
     {
       "title": "You can now use Claude by talking to your Apple Watch",
       "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
@@ -73,16 +187,6 @@
       "score": 4,
       "matched": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T16:01:24+00:00",
-      "score": 2,
-      "matched": [
-        "google"
       ]
     },
     {
@@ -159,92 +263,6 @@
       "score": 4,
       "matched": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-30T21:17:40+00:00",
-      "score": 8,
-      "matched": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "Ars Technica",
-      "published": "2026-11-30T20:13:36+00:00",
-      "score": 12,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "agents",
-        "productivity"
-      ]
-    },
-    {
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-30T20:09:28+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "The Verge AI",
-      "published": "2026-11-30T18:06:28-05:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "source": "Wired AI",
-      "published": "2026-11-30T18:02:03+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch AI",
-      "published": "2026-11-30T16:44:41+00:00",
-      "score": 2,
-      "matched": [
-        "google"
-      ]
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "source": "The Verge AI",
-      "published": "2026-11-30T14:14:07-05:00",
-      "score": 5,
-      "matched": [
-        "openai",
-        "chatgpt"
-      ]
-    },
-    {
-      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "source": "Wired AI",
-      "published": "2026-11-30T07:00:00+00:00",
-      "score": 3,
-      "matched": [
-        "claude",
-        "chatgpt"
       ]
     }
   ],
