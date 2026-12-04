@@ -1,6 +1,107 @@
 {
-  "updated": "2026-12-03T05:25:28.475933+00:00",
+  "updated": "2026-12-04T06:12:50.666907+00:00",
   "items": [
+    {
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "source": "Ars Technica",
+      "published": "2026-12-03T20:01:42+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "source": "Ars Technica",
+      "published": "2026-12-03T18:39:06+00:00",
+      "score": 2,
+      "matched": [
+        "microsoft"
+      ]
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "published": "2026-12-03T15:22:46-05:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T15:17:42+00:00",
+      "score": 10,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-03T14:00:00+00:00",
+      "score": 2,
+      "matched": [
+        "governance"
+      ]
+    },
+    {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge AI",
+      "published": "2026-12-03T13:00:00-05:00",
+      "score": 4,
+      "matched": [
+        "gemini",
+        "google"
+      ]
+    },
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "source": "The Verge AI",
+      "published": "2026-12-03T10:16:24-05:00",
+      "score": 6,
+      "matched": [
+        "anthropic",
+        "openai",
+        "microsoft",
+        "google"
+      ]
+    },
+    {
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "source": "The Verge AI",
+      "published": "2026-12-03T10:00:00-05:00",
+      "score": 5,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge AI",
+      "published": "2026-12-03T05:28:30-05:00",
+      "score": 10,
+      "matched": [
+        "anthropic",
+        "openai",
+        "microsoft",
+        "google"
+      ]
+    },
     {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -44,17 +145,6 @@
       ]
     },
     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge AI",
-      "published": "2026-12-02T14:01:43-05:00",
-      "score": 6,
-      "matched": [
-        "gemini",
-        "google"
-      ]
-    },
-    {
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch AI",
@@ -75,128 +165,6 @@
         "enterprise ai",
         "accenture",
         "enterprise"
-      ]
-    },
-    {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-02T13:00:00+00:00",
-      "score": 15,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "anthropic",
-        "openai",
-        "agents"
-      ]
-    },
-    {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "source": "The Verge AI",
-      "published": "2026-12-02T09:30:00-05:00",
-      "score": 11,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "openai",
-        "enterprise",
-        "agents"
-      ]
-    },
-    {
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "source": "The Verge AI",
-      "published": "2026-12-02T07:27:57-05:00",
-      "score": 2,
-      "matched": [
-        "google"
-      ]
-    },
-    {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T23:25:16+00:00",
-      "score": 4,
-      "matched": [
-        "claude"
-      ]
-    },
-    {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T20:16:23+00:00",
-      "score": 2,
-      "matched": [
-        "regulation"
-      ]
-    },
-    {
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "Ars Technica",
-      "published": "2026-12-01T19:17:08+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T18:59:25+00:00",
-      "score": 18,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "anthropic",
-        "openai",
-        "agents"
-      ]
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-01T17:45:00+00:00",
-      "score": 2,
-      "matched": [
-        "enterprise"
-      ]
-    },
-    {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "source": "The Verge AI",
-      "published": "2026-12-01T17:15:33-05:00",
-      "score": 2,
-      "matched": [
-        "google"
-      ]
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge AI",
-      "published": "2026-12-01T16:07:43-05:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge AI",
-      "published": "2026-12-01T15:45:10-05:00",
-      "score": 2,
-      "matched": [
-        "google"
       ]
     },
     {
@@ -232,16 +200,6 @@
       ]
     },
     {
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "source": "The Verge AI",
-      "published": "2026-12-01T12:34:13-05:00",
-      "score": 2,
-      "matched": [
-        "ai agent"
-      ]
-    },
-    {
       "title": "Raising the stakes for enterprise networks with AI modernization",
       "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
       "source": "MIT Tech Review",
@@ -253,16 +211,6 @@
         "ai agents",
         "enterprise",
         "agents"
-      ]
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-01T10:25:16+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
       ]
     }
   ],
