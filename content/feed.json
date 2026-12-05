@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-04T06:12:50.666907+00:00",
+  "updated": "2026-12-05T14:36:53.324420+00:00",
   "items": [
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T00:14:47+00:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T21:02:42+00:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T13:00:00+00:00",
+      "score": 5,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-04T10:00:00+00:00",
+      "score": 2,
+      "matched": [
+        "anthropic"
+      ]
+    },
     {
       "title": "Google gives Googlebook OS some much-needed attention in big December update",
       "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
@@ -9,16 +51,6 @@
       "score": 2,
       "matched": [
         "google"
-      ]
-    },
-    {
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T18:39:06+00:00",
-      "score": 2,
-      "matched": [
-        "microsoft"
       ]
     },
     {
@@ -65,44 +97,6 @@
       ]
     },
     {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge AI",
-      "published": "2026-12-03T10:16:24-05:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "openai",
-        "microsoft",
-        "google"
-      ]
-    },
-    {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "source": "The Verge AI",
-      "published": "2026-12-03T10:00:00-05:00",
-      "score": 5,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "agents"
-      ]
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "source": "The Verge AI",
-      "published": "2026-12-03T05:28:30-05:00",
-      "score": 10,
-      "matched": [
-        "anthropic",
-        "openai",
-        "microsoft",
-        "google"
-      ]
-    },
-    {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch AI",
@@ -123,51 +117,6 @@
       ]
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "Ars Technica",
-      "published": "2026-12-02T19:21:36+00:00",
-      "score": 6,
-      "matched": [
-        "gemini",
-        "google"
-      ]
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-02T14:35:00+00:00",
-      "score": 6,
-      "matched": [
-        "openai",
-        "chatgpt"
-      ]
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-02T14:00:00+00:00",
-      "score": 8,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-02T13:01:50+00:00",
-      "score": 10,
-      "matched": [
-        "enterprise ai",
-        "accenture",
-        "enterprise"
-      ]
-    },
-    {
       "title": "Building the next cognitive network",
       "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Tech Review",
@@ -175,42 +124,6 @@
       "score": 2,
       "matched": [
         "agentic"
-      ]
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-01T13:10:00+00:00",
-      "score": 2,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-01T13:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "ai agent",
-        "enterprise",
-        "productivity"
-      ]
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-01T12:00:00+00:00",
-      "score": 9,
-      "matched": [
-        "agentic",
-        "ai agent",
-        "ai agents",
-        "enterprise",
-        "agents"
       ]
     }
   ],
