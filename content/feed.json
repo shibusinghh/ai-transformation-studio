@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-05T14:36:53.324420+00:00",
+  "updated": "2026-12-06T14:36:29.305541+00:00",
   "items": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T20:22:40+00:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge AI",
+      "published": "2026-12-05T14:49:32-05:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "openai"
+      ]
+    },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -41,16 +63,6 @@
       "score": 2,
       "matched": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-      "source": "Ars Technica",
-      "published": "2026-12-03T20:01:42+00:00",
-      "score": 2,
-      "matched": [
-        "google"
       ]
     },
     {
@@ -97,16 +109,6 @@
       ]
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-03T02:10:36+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
       "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
       "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
       "source": "Wired AI",
@@ -114,16 +116,6 @@
       "score": 4,
       "matched": [
         "openai"
-      ]
-    },
-    {
-      "title": "Building the next cognitive network",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-01T15:00:00+00:00",
-      "score": 2,
-      "matched": [
-        "agentic"
       ]
     }
   ],
