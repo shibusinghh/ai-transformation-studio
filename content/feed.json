@@ -1,8 +1,61 @@
 {
-  "updated": "2026-12-07T17:24:24.635179+00:00",
+  "updated": "2026-12-08T16:59:50.219838+00:00",
   "items": [
     {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T16:00:00+00:00",
+      "score": 4,
+      "matched": [
+        "ai agent"
+      ]
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T16:00:00+00:00",
+      "score": 2,
+      "matched": [
+        "productivity"
+      ]
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T15:01:22+00:00",
+      "score": 3,
+      "matched": [
+        "openai",
+        "microsoft"
+      ]
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T11:00:00+00:00",
+      "score": 10,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "source": "Wired AI",
+      "published": "2026-12-08T08:53:06+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI",
       "published": "2026-12-07T15:47:33+00:00",
@@ -10,6 +63,20 @@
       "matched": [
         "openai",
         "chatgpt"
+      ]
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "published": "2026-12-07T13:26:12-05:00",
+      "score": 16,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "openai",
+        "agents",
+        "microsoft"
       ]
     },
     {
@@ -65,48 +132,6 @@
       "matched": [
         "anthropic",
         "openai"
-      ]
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-05T00:14:47+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T21:02:42+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-04T13:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "agents"
-      ]
-    },
-    {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-04T10:00:00+00:00",
-      "score": 2,
-      "matched": [
-        "anthropic"
       ]
     }
   ],
