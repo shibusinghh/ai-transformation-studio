@@ -1,6 +1,175 @@
 {
-  "updated": "2026-12-08T16:59:50.219838+00:00",
+  "updated": "2026-12-09T19:14:54.521521+00:00",
   "items": [
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T17:50:19+00:00",
+      "score": 6,
+      "matched": [
+        "ai agent",
+        "google"
+      ]
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T17:47:47+00:00",
+      "score": 5,
+      "matched": [
+        "gemini",
+        "google",
+        "chatgpt"
+      ]
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T15:25:26+00:00",
+      "score": 10,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-09T14:54:05+00:00",
+      "score": 2,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T14:30:00+00:00",
+      "score": 6,
+      "matched": [
+        "gemini",
+        "google"
+      ]
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge AI",
+      "published": "2026-12-09T09:30:00-05:00",
+      "score": 13,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "gemini",
+        "agents",
+        "google"
+      ]
+    },
+    {
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T23:06:51+00:00",
+      "score": 5,
+      "matched": [
+        "regulation",
+        "agents",
+        "microsoft"
+      ]
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T20:32:13+00:00",
+      "score": 10,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T19:45:07+00:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "published": "2026-12-08T19:44:47+00:00",
+      "score": 2,
+      "matched": [
+        "microsoft"
+      ]
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T18:00:00+00:00",
+      "score": 8,
+      "matched": [
+        "layoff",
+        "layoffs"
+      ]
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "Ars Technica",
+      "published": "2026-12-08T17:14:00+00:00",
+      "score": 6,
+      "matched": [
+        "gemini",
+        "transparency",
+        "google"
+      ]
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-08T17:00:00+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "source": "Wired AI",
+      "published": "2026-12-08T17:00:00+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge AI",
+      "published": "2026-12-08T16:31:00-05:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
     {
       "title": "Nori launches an AI agent to help families manage their everyday lives",
       "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
@@ -12,8 +181,8 @@
       ]
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
       "source": "TechCrunch AI",
       "published": "2026-12-08T16:00:00+00:00",
       "score": 2,
@@ -22,26 +191,34 @@
       ]
     },
     {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T15:01:22+00:00",
-      "score": 3,
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge AI",
+      "published": "2026-12-08T13:21:20-05:00",
+      "score": 2,
       "matched": [
-        "openai",
         "microsoft"
       ]
     },
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-08T11:00:00+00:00",
-      "score": 10,
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge AI",
+      "published": "2026-12-08T13:00:00-05:00",
+      "score": 4,
       "matched": [
-        "ai agent",
-        "ai agents",
-        "agents"
+        "ai agent"
+      ]
+    },
+    {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source": "The Verge AI",
+      "published": "2026-12-08T12:00:00-05:00",
+      "score": 4,
+      "matched": [
+        "gemini",
+        "google"
       ]
     },
     {
@@ -52,31 +229,6 @@
       "score": 4,
       "matched": [
         "anthropic"
-      ]
-    },
-    {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-07T15:47:33+00:00",
-      "score": 6,
-      "matched": [
-        "openai",
-        "chatgpt"
-      ]
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge AI",
-      "published": "2026-12-07T13:26:12-05:00",
-      "score": 16,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "openai",
-        "agents",
-        "microsoft"
       ]
     },
     {
@@ -96,41 +248,6 @@
       "published": "2026-12-07T11:21:08+00:00",
       "score": 4,
       "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI",
-      "published": "2026-12-06T14:11:59-05:00",
-      "score": 12,
-      "matched": [
-        "agentic",
-        "ai agent",
-        "ai agents",
-        "agents"
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-05T20:22:40+00:00",
-      "score": 8,
-      "matched": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge AI",
-      "published": "2026-12-05T14:49:32-05:00",
-      "score": 8,
-      "matched": [
-        "anthropic",
         "openai"
       ]
     }
