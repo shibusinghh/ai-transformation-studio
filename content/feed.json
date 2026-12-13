@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-12T20:56:32.127587+00:00",
+  "updated": "2026-12-13T20:11:38.277070+00:00",
   "items": [
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T19:33:17+00:00",
+      "score": 6,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "source": "Wired AI",
+      "published": "2026-12-13T11:30:00+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -148,26 +169,6 @@
       "score": 2,
       "matched": [
         "ai agent"
-      ]
-    },
-    {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "source": "Wired AI",
-      "published": "2026-12-09T21:00:00+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-09T14:54:05+00:00",
-      "score": 2,
-      "matched": [
-        "openai"
       ]
     }
   ],
