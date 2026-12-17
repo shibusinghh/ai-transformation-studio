@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-16T16:13:10.353353+00:00",
+  "updated": "2026-12-17T11:50:34.297254+00:00",
   "items": [
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T00:21:58+00:00",
+      "score": 8,
+      "matched": [
+        "anthropic",
+        "openai"
+      ]
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T22:01:11+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "source": "Wired AI",
+      "published": "2026-12-16T20:45:00+00:00",
+      "score": 10,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "published": "2026-12-16T17:49:10+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T17:39:53+00:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
     {
       "title": "Modernizing enterprise infrastructure for AI",
       "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -12,6 +65,16 @@
       ]
     },
     {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "published": "2026-12-16T13:20:59-05:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
+    {
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "source": "Ars Technica",
@@ -19,6 +82,20 @@
       "score": 2,
       "matched": [
         "chatgpt"
+      ]
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "published": "2026-12-16T11:33:19-05:00",
+      "score": 15,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "openai",
+        "agents",
+        "deployment"
       ]
     },
     {
@@ -131,63 +208,6 @@
       ]
     },
     {
-      "title": "Muse AI now has a Windows app",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "source": "The Verge AI",
-      "published": "2026-12-15T13:46:25-05:00",
-      "score": 3,
-      "matched": [
-        "ai agent",
-        "microsoft"
-      ]
-    },
-    {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "source": "The Verge AI",
-      "published": "2026-12-15T13:12:17-05:00",
-      "score": 2,
-      "matched": [
-        "google"
-      ]
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T12:41:58+00:00",
-      "score": 10,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "agents"
-      ]
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-15T12:24:20+00:00",
-      "score": 4,
-      "matched": [
-        "claude"
-      ]
-    },
-    {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "source": "The Verge AI",
-      "published": "2026-12-15T11:30:00-05:00",
-      "score": 9,
-      "matched": [
-        "copilot",
-        "claude",
-        "gemini",
-        "microsoft",
-        "chatgpt"
-      ]
-    },
-    {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
       "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
       "source": "Wired AI",
@@ -205,37 +225,6 @@
       "score": 2,
       "matched": [
         "compliance"
-      ]
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T20:41:52+00:00",
-      "score": 3,
-      "matched": [
-        "enterprise ai",
-        "enterprise"
-      ]
-    },
-    {
-      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-      "source": "Ars Technica",
-      "published": "2026-12-14T19:47:27+00:00",
-      "score": 2,
-      "matched": [
-        "microsoft"
-      ]
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-14T19:38:11+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
       ]
     },
     {
@@ -260,16 +249,6 @@
         "ai agents",
         "agents",
         "employees"
-      ]
-    },
-    {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired AI",
-      "published": "2026-12-13T11:30:00+00:00",
-      "score": 2,
-      "matched": [
-        "google"
       ]
     }
   ],
