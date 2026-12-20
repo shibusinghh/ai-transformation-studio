@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-19T10:55:30.708826+00:00",
+  "updated": "2026-12-20T10:59:50.307665+00:00",
   "items": [
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired AI",
+      "published": "2026-12-20T10:30:00+00:00",
+      "score": 4,
+      "matched": [
+        "openai"
+      ]
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-19T20:43:28+00:00",
+      "score": 2,
+      "matched": [
+        "rollout"
+      ]
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-19T20:05:57+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -136,17 +166,6 @@
       ]
     },
     {
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Wired AI",
-      "published": "2026-12-17T17:00:00+00:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
       "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch AI",
@@ -174,17 +193,6 @@
       "score": 4,
       "matched": [
         "claude"
-      ]
-    },
-    {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "published": "2026-12-17T08:30:00-05:00",
-      "score": 5,
-      "matched": [
-        "ai agent",
-        "agents"
       ]
     },
     {
