@@ -1,6 +1,73 @@
 {
-  "updated": "2026-12-23T12:34:05.365619+00:00",
+  "updated": "2026-12-24T12:42:26.164417+00:00",
   "items": [
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "published": "2026-12-24T10:00:00+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "published": "2026-12-24T05:50:37-05:00",
+      "score": 5,
+      "matched": [
+        "openai",
+        "agents"
+      ]
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-23T18:51:10+00:00",
+      "score": 15,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "anthropic",
+        "agents",
+        "employees"
+      ]
+    },
+    {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica",
+      "published": "2026-12-23T16:01:07+00:00",
+      "score": 2,
+      "matched": [
+        "regulation"
+      ]
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge AI",
+      "published": "2026-12-23T11:07:21-05:00",
+      "score": 4,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge AI",
+      "published": "2026-12-23T10:13:22-05:00",
+      "score": 6,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
     {
       "title": "AI agents are asking questions about their consciousness",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -43,26 +110,6 @@
       "matched": [
         "anthropic",
         "openai"
-      ]
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge AI",
-      "published": "2026-12-22T08:27:18-05:00",
-      "score": 2,
-      "matched": [
-        "google"
-      ]
-    },
-    {
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "source": "Ars Technica",
-      "published": "2026-12-21T22:11:56+00:00",
-      "score": 2,
-      "matched": [
-        "google"
       ]
     },
     {
@@ -182,42 +229,11 @@
       ]
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T14:34:10+00:00",
-      "score": 4,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge AI",
-      "published": "2026-12-21T14:00:00-05:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
       "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "source": "Wired AI",
       "published": "2026-12-21T12:00:00+00:00",
       "score": 2,
-      "matched": [
-        "openai"
-      ]
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "source": "Wired AI",
-      "published": "2026-12-20T10:30:00+00:00",
-      "score": 4,
       "matched": [
         "openai"
       ]
