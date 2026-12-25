@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-24T12:42:26.164417+00:00",
+  "updated": "2026-12-25T12:29:06.217196+00:00",
   "items": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T22:32:42+00:00",
+      "score": 14,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "openai",
+        "agents"
+      ]
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T15:00:00+00:00",
+      "score": 6,
+      "matched": [
+        "claude",
+        "chatgpt"
+      ]
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "published": "2026-12-24T13:00:00-05:00",
+      "score": 2,
+      "matched": [
+        "agentic"
+      ]
+    },
     {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -10,6 +44,16 @@
       "matched": [
         "anthropic",
         "claude"
+      ]
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "published": "2026-12-24T08:08:03-05:00",
+      "score": 2,
+      "matched": [
+        "employees"
       ]
     },
     {
@@ -102,17 +146,6 @@
       ]
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "source": "The Verge AI",
-      "published": "2026-12-22T14:43:10-05:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "openai"
-      ]
-    },
-    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "TechCrunch AI",
@@ -154,17 +187,6 @@
       ]
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-21T19:26:41+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "source": "TechCrunch AI",
@@ -192,50 +214,6 @@
       "score": 2,
       "matched": [
         "google"
-      ]
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T17:00:00+00:00",
-      "score": 4,
-      "matched": [
-        "agentic"
-      ]
-    },
-    {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T16:42:11+00:00",
-      "score": 14,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "openai",
-        "agents"
-      ]
-    },
-    {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-21T14:52:36+00:00",
-      "score": 6,
-      "matched": [
-        "agentic",
-        "ai agent"
-      ]
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "source": "Wired AI",
-      "published": "2026-12-21T12:00:00+00:00",
-      "score": 2,
-      "matched": [
-        "openai"
       ]
     }
   ],
