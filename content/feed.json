@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-26T11:50:18.235310+00:00",
+  "updated": "2026-12-27T11:57:26.677323+00:00",
   "items": [
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired AI",
+      "published": "2026-12-27T10:30:00+00:00",
+      "score": 4,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
     {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
@@ -121,39 +132,6 @@
       "matched": [
         "anthropic",
         "claude"
-      ]
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T20:43:51+00:00",
-      "score": 10,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "agents"
-      ]
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "Wired AI",
-      "published": "2026-12-22T18:00:43+00:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-22T15:45:15+00:00",
-      "score": 2,
-      "matched": [
-        "ai agent"
       ]
     }
   ],
