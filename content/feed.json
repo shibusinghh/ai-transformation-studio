@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-27T11:57:26.677323+00:00",
+  "updated": "2026-12-28T14:42:13.944926+00:00",
   "items": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-27T19:32:22+00:00",
+      "score": 6,
+      "matched": [
+        "gemini",
+        "google"
+      ]
+    },
     {
       "title": "It’s Official. I’m a Widget Guy Now",
       "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
@@ -55,83 +66,6 @@
       "score": 2,
       "matched": [
         "agentic"
-      ]
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Tech Review",
-      "published": "2026-12-24T10:00:00+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic",
-        "claude"
-      ]
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge AI",
-      "published": "2026-12-24T08:08:03-05:00",
-      "score": 2,
-      "matched": [
-        "employees"
-      ]
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge AI",
-      "published": "2026-12-24T05:50:37-05:00",
-      "score": 5,
-      "matched": [
-        "openai",
-        "agents"
-      ]
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-23T18:51:10+00:00",
-      "score": 15,
-      "matched": [
-        "ai agent",
-        "ai agents",
-        "anthropic",
-        "agents",
-        "employees"
-      ]
-    },
-    {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source": "Ars Technica",
-      "published": "2026-12-23T16:01:07+00:00",
-      "score": 2,
-      "matched": [
-        "regulation"
-      ]
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge AI",
-      "published": "2026-12-23T11:07:21-05:00",
-      "score": 4,
-      "matched": [
-        "anthropic"
-      ]
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source": "The Verge AI",
-      "published": "2026-12-23T10:13:22-05:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "claude"
       ]
     }
   ],
