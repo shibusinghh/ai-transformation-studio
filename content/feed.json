@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-29T13:49:32.260481+00:00",
+  "updated": "2026-12-30T13:00:54.847657+00:00",
   "items": [
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired AI",
+      "published": "2026-12-30T11:00:00+00:00",
+      "score": 10,
+      "matched": [
+        "ai agent",
+        "ai agents",
+        "agents"
+      ]
+    },
+    {
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "published": "2026-12-30T07:00:00-05:00",
+      "score": 2,
+      "matched": [
+        "anthropic"
+      ]
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "published": "2026-12-30T06:00:48-05:00",
+      "score": 2,
+      "matched": [
+        "google"
+      ]
+    },
     {
       "title": "The Worst Hacks of 2026",
       "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
@@ -9,6 +41,18 @@
       "score": 2,
       "matched": [
         "ai agent"
+      ]
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:00:00-05:00",
+      "score": 7,
+      "matched": [
+        "anthropic",
+        "claude",
+        "google"
       ]
     },
     {
@@ -53,17 +97,6 @@
       "matched": [
         "anthropic",
         "claude"
-      ]
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired AI",
-      "published": "2026-12-26T10:30:00+00:00",
-      "score": 6,
-      "matched": [
-        "gemini",
-        "google"
       ]
     }
   ],
