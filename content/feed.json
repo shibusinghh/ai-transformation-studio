@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T13:00:54.847657+00:00",
+  "updated": "2026-12-31T13:21:42.153894+00:00",
   "items": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T15:27:00+00:00",
+      "score": 4,
+      "matched": [
+        "gemini",
+        "google"
+      ]
+    },
     {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
@@ -11,6 +22,17 @@
         "ai agent",
         "ai agents",
         "agents"
+      ]
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "published": "2026-12-30T09:28:47-05:00",
+      "score": 6,
+      "matched": [
+        "gemini",
+        "google"
       ]
     },
     {
@@ -86,17 +108,6 @@
       "matched": [
         "gemini",
         "google"
-      ]
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "source": "Wired AI",
-      "published": "2026-12-27T10:30:00+00:00",
-      "score": 4,
-      "matched": [
-        "anthropic",
-        "claude"
       ]
     }
   ],
