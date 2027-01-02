@@ -1,6 +1,17 @@
 {
-  "updated": "2027-01-01T13:52:04.682781+00:00",
+  "updated": "2027-01-02T12:31:25.950170+00:00",
   "items": [
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "published": "2027-01-01T11:56:47-05:00",
+      "score": 6,
+      "matched": [
+        "anthropic",
+        "claude"
+      ]
+    },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -63,39 +74,6 @@
       "score": 2,
       "matched": [
         "google"
-      ]
-    },
-    {
-      "title": "The Worst Hacks of 2026",
-      "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "source": "Wired AI",
-      "published": "2026-12-29T10:00:00+00:00",
-      "score": 2,
-      "matched": [
-        "ai agent"
-      ]
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI",
-      "published": "2026-12-29T08:00:00-05:00",
-      "score": 7,
-      "matched": [
-        "anthropic",
-        "claude",
-        "google"
-      ]
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI",
-      "published": "2026-12-28T20:33:01+00:00",
-      "score": 6,
-      "matched": [
-        "anthropic",
-        "openai"
       ]
     }
   ],
